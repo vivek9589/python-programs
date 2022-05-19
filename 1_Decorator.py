@@ -35,6 +35,7 @@ func1()
 '''
 # @ use for decorators 
 
+import utils.session
 def decorator_function(any_function):
     def wrapper_function():
         print("this is awesome function")
